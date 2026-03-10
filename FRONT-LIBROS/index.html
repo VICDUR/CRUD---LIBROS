@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Api Libros</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+    
+      <section>
+        <h2>Buscar Libro</h2>
+        <form id="form-buscar-x-nombre">
+          <input
+          type="text"
+          id="buscarLibro"
+          placeholder="libro"
+          required
+          />
+         <label>
+          <input type="radio" name="tipoBusqueda" id="buscarTitulo" value="titulo" checked>
+          Título
+        </label>
+
+        <label>
+          <input type="radio" name="tipoBusqueda" id="buscarId" value="id">
+          ID
+        </label>
+          <button class="btnBuscarLibro" type="submit">Buscar</button>
+        </form>
+        <ul id="resultadoLibro"></ul>
+       </section>
+         <!-- Formulario para crear un libro -->
+      <section>
+        <h2 class="modifyH2">Crear un Libro</h2>
+        <form id="form-libro">
+          <!-- Campo oculto para el ID -->
+          <input type="hidden" id="libroId" value=""/>
+          <input type="text" id="titulo" placeholder="titulo" required />
+          <input type="text" id="autor" placeholder="Autor" required />
+          <input
+            type="number"
+            id="paginas"
+            placeholder="No de Paginas"
+            required
+          />
+          <button type="submit" id="crearLibro" >Crear</button>
+          <button type="button" id="actualizarLibro" style="display: none">Actualizar</button>
+          <button type="button" id="cancelarLibro" style="display: none">Cancelar</button>
+        </form>
+      </section>
+
+      <!-- Listado de libros -->
+      <section>
+        <h2>Listado de libros</h2>
+        <ul id="lista-libros"></ul>
+      </section>
+    </div>
+    <script src="js/app.js" type="module"></script>
+  </body>
+</html>

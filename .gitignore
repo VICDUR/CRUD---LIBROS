@@ -1,0 +1,8 @@
+# Dependencias backend
+BACK-LIBROS/node_modules
+
+# Variables de entorno
+BACK-LIBROS/.env
+
+# Archivos del sistema
+.DS_Store
